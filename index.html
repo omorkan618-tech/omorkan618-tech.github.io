@@ -29,10 +29,10 @@ let points = Number(localStorage.getItem('points') || 0);
 document.getElementById('points').innerText = points;
 function earn(){
   show_12610060().then(() => {
-    points += 10;
+    points += 100;
     localStorage.setItem('points', points);
     document.getElementById('points').innerText = points;
-    alert('অভিনন্দন! ১০ পয়েন্ট পাইছো 🎉');
+    alert('অভিনন্দন! ১০০ পয়েন্ট পাইছো 🎉');
   });
 }
 </script>
