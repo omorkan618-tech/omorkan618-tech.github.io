@@ -3,36 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DLS Tips BD</title>
-<script src='//libtl.com/sdk.js' data-zone='12610060' data-sdk='show_12610060'></script>
-<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<title>Live Score BD</title>
+<script src='//libtl.com/sdk.js' data-zone='11232161' data-sdk='show_11232161'></script>
 <style>
-body{font-family:sans-serif;background:#0f172a;color:#fff;text-align:center;padding:30px 20px}
-h1{font-size:28px}
-p{color:#cbd5e1;font-size:17px;line-height:1.6}
-button{background:#22c55e;color:#fff;border:0;padding:16px 30px;font-size:20px;border-radius:14px;width:100%;margin-top:20px}
-.box{background:#1e293b;padding:20px;border-radius:16px;margin-top:20px}
+body { font-family: Arial, sans-serif; background: #0f172a; color: white; text-align: center; padding: 40px 20px; }
+h1 { font-size: 32px; }
+p { font-size: 18px; color: #cbd5e1; }
+button { background: #22c55e; color: white; border: none; padding: 15px 40px; font-size: 20px; border-radius: 12px; margin-top: 30px; }
 </style>
 </head>
 <body>
-<h1>Live Score BD</h1>
-<p>প্রতিদিন DLS টিপস, কয়েন আর জেম পাওয়ার উপায় জানতে বটের সাথেই থাকো।</p>
-<div class="box">
-<p>🎁 বিজ্ঞাপন দেখলেই পয়েন্ট পাবা</p>
-<p>আমার পয়েন্ট: <b id="points">0</b></p>
-<button onclick="earn()">💰 Earn</button>
-</div>
+<h1>Live Score BD ⚽🏏</h1>
+<p>⚽ ফুটবল, 🏏 ক্রিকেট লাইভ স্কোর আর সব খবর সবার আগে</p>
+<p>বিজ্ঞাপন দেখলেই কয়েন পাবা 🪙</p>
+<button onclick="earn()">🪙 Earn</button>
 <script>
-Telegram.WebApp.ready();
-Telegram.WebApp.expand();
-let points = Number(localStorage.getItem('points') || 0);
-document.getElementById('points').innerText = points;
-function earn(){
-  show_12610060().then(() => {
-    points += 100;
-    localStorage.setItem('points', points);
-    document.getElementById('points').innerText = points;
-    alert('অভিনন্দন! ১০০ পয়েন্ট পাইছো 🎉');
+function earn() {
+  show_11232161().then(function() {
+    alert('কয়েন পাইছো! 🪙');
   });
 }
 </script>
